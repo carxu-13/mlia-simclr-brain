@@ -1,9 +1,9 @@
 # Using the shared evaluation code
 
-The evaluation changes are on `codex/shared-evaluation`. To inspect them in an existing
-clone, run `git fetch origin` and `git switch --track origin/codex/shared-evaluation`
+The evaluation changes are on `srikar/evaluation`. To inspect them in an existing
+clone, run `git fetch origin` and `git switch --track origin/srikar/evaluation`
 (if you do not already have that local branch). To use them on your own branch, merge
-`origin/codex/shared-evaluation` when ready. Save any uncommitted work before switching
+`origin/srikar/evaluation` when ready. Save any uncommitted work before switching
 branches. Install `requirements-evaluation.txt` if your environment does not already have
 those packages. Run commands from the repository root.
 
