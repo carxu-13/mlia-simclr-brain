@@ -1,8 +1,10 @@
 # Datasets and generated artifacts
+checkpoints/
 features/
 outputs/
 *.npy
 *.pt
+*.pth
 *.ckpt
 
 # Python and notebooks
