@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 10,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "classifier_lr": 0.001,
+  "loss": "cross_entropy",
+  "selection_metric": "validation_macro_f1_temporary_head",
+  "image_slot": 1,
+  "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
+  "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "std": [
+    0.2290000021457672,
+    0.2239999920129776,
+    0.22499999403953552
+  ],
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "checkpoint_sha256": "29a3786bb128424b14893741a4e4fc9bd343eafcea9d7706a88ce5e7b011c686",
+  "split_sha256": "105d26f6f9e59005b8e483820106abb8b13325dc64d94e82037046167a88d5e8",
+  "images_sha256": "17e65606cdeebda4b66ecc82babcae128910ceaad3b8cb9c1c82c370e1d98649",
+  "labels_sha256": "94f7fd91961fde8e53be42ff3253ee38a0c3669d455217491a18c3027738c0b3",
+  "torch_version": "2.15.0",
+  "device": "mps",
+  "smoke_test": false,
+  "configuration": "FT-2",
+  "encoder_lr": 0.0001,
+  "trainable_encoder_layers": "all",
+  "trainable_encoder_parameters": 23508032,
+  "epoch": 10,
+  "train_loss": 0.03269666627049446,
+  "train_accuracy": 0.990188679245283,
+  "train_macro_f1": 0.9906966353286069,
+  "train_macro_auroc": 0.9994928176750694,
+  "val_loss": 0.3717037345989641,
+  "val_accuracy": 0.8885542168674698,
+  "val_macro_f1": 0.8910916916655798,
+  "val_macro_auroc": 0.9679054880226575
+}

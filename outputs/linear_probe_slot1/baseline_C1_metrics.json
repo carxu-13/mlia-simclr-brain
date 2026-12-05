@@ -1,0 +1,35 @@
+{
+  "image_slot": 1,
+  "encoder": "OpenMMLab SimCLR ResNet50 200e",
+  "encoder_frozen": true,
+  "split": "train_val_seed42.npz",
+  "C": 1.0,
+  "train_accuracy": 1.0,
+  "validation_accuracy": 0.6807228915662651,
+  "macro_precision": 0.6773737373737374,
+  "macro_recall": 0.6822279275424333,
+  "macro_f1": 0.678517829369946,
+  "macro_auroc_ovr": 0.8252134513065691,
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "confusion_matrix": [
+    [
+      94,
+      7,
+      22
+    ],
+    [
+      7,
+      71,
+      17
+    ],
+    [
+      31,
+      22,
+      61
+    ]
+  ]
+}
