@@ -1,0 +1,24 @@
+{
+  "source_commit": "a62b8b769a948455ca813affd35417f83a9eba77",
+  "source_notebook": "notebooks/01_find_files.ipynb",
+  "seed": 42,
+  "validation_fraction": 0.2,
+  "numpy_version": "2.5.5",
+  "sklearn_version": "1.9.1",
+  "reference_indices_and_labels_match": true,
+  "status": "reference_verified",
+  "hash_encoding": "ordered little-endian int64 bytes, SHA-256",
+  "train_idx_sha256": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607",
+  "val_idx_sha256": "a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
+  "labels_sha256": "0ce24f1d27e0f5f78e61cd6dcae579099c1a7192544989f2b96fe77ac78d749d",
+  "train_class_counts": [
+    489,
+    382,
+    454
+  ],
+  "val_class_counts": [
+    123,
+    95,
+    114
+  ]
+}
