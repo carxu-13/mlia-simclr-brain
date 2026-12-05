@@ -1,7 +1,7 @@
 # Datasets and generated artifacts
 checkpoints/
 features/
-outputs/
+# outputs/
 *.npy
 *.pt
 *.pth

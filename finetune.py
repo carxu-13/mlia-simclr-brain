@@ -1,4 +1,3 @@
-"""Run from repository root. Supervised adaptation, not final linear probing."""
 import argparse
 import csv
 import hashlib
@@ -185,3 +184,4 @@ if __name__=='__main__':
         print(f'Checks passed: train={len(train)}, val={len(val)}, features={tuple(features.shape)}')
     else:
         run(a)
+
