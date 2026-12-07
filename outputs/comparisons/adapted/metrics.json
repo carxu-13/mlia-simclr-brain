@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "experiment_id": "adapted_slot1_selected",
+    "representation": "adapted",
+    "evaluation_set": "validation",
+    "dataset_id": "provided_brain_training_arrays",
+    "split_id": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607:a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
+    "encoder_id": "aacea31752d84408be550c4676264651aaf767eae1a7bcf146f4cd77ca8aed67",
+    "classifier_id": "linear_probe_slot1_adapted/selected_pipeline.joblib",
+    "code_commit": "42f42b323b0c390d804b0a88199f48612990c431",
+    "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
+    "image_slot": 1,
+    "encoder_frozen": true,
+    "synthetic": false,
+    "classifier_settings": {
+      "C": 0.01,
+      "scaler": "StandardScaler",
+      "selection_metric": "validation_macro_f1",
+      "candidate_C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ]
+    }
+  },
+  "n_samples": 332,
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "sample_ids_sha256": "af2ff00f9383d45edd625904836c77c44cba70222cd3144a1a8b50429b4087fd",
+  "metrics": {
+    "accuracy": 0.9096385542168675,
+    "macro_precision": 0.9122424649142206,
+    "macro_recall": 0.9080872913992298,
+    "macro_f1": 0.9096216803544719,
+    "macro_auroc_ovr": 0.9669585721494279
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "precision": 0.9007633587786259,
+      "recall": 0.959349593495935,
+      "f1": 0.9291338582677166,
+      "support": 123,
+      "auroc_ovr": 0.9726922628077956
+    },
+    {
+      "class_id": 1,
+      "precision": 0.945054945054945,
+      "recall": 0.9052631578947369,
+      "f1": 0.9247311827956989,
+      "support": 95,
+      "auroc_ovr": 0.9791250277592716
+    },
+    {
+      "class_id": 2,
+      "precision": 0.8909090909090909,
+      "recall": 0.8596491228070176,
+      "f1": 0.875,
+      "support": 114,
+      "auroc_ovr": 0.9490584258812167
+    }
+  ],
+  "confusion_matrix": [
+    [
+      118,
+      0,
+      5
+    ],
+    [
+      2,
+      86,
+      7
+    ],
+    [
+      11,
+      5,
+      98
+    ]
+  ],
+  "confusion_matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted"
+  },
+  "warnings": []
+}
