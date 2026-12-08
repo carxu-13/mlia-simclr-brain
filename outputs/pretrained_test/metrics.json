@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "experiment_id": "pretrained_slot1_test",
+    "representation": "pretrained",
+    "evaluation_set": "test",
+    "dataset_id": "provided_brain_test_arrays",
+    "split_id": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607:a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
+    "encoder_id": "192b37e822d0e0d04a27e23ad48a64ac58f9dfc313fee20ba0cf90bf29ac8b17",
+    "classifier_id": "linear_probe_slot1/selected_pipeline.joblib",
+    "code_commit": "44b28449e6745518929ab501aae72e893c83eaa5",
+    "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
+    "image_slot": 1,
+    "encoder_frozen": true,
+    "synthetic": false,
+    "classifier_settings": {
+      "C": 0.1,
+      "scaler": "StandardScaler"
+    }
+  },
+  "n_samples": 293,
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "sample_ids_sha256": "d8562792ff352f8c428c67388d2127df640f1ef00a69c7c0c7a9a2f5e873ce5e",
+  "metrics": {
+    "accuracy": 0.6450511945392492,
+    "macro_precision": 0.6413637269019654,
+    "macro_recall": 0.6460308729285628,
+    "macro_f1": 0.6423282104339868,
+    "macro_auroc_ovr": 0.8201800363885652
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "precision": 0.6936936936936937,
+      "recall": 0.7129629629629629,
+      "f1": 0.7031963470319634,
+      "support": 108,
+      "auroc_ovr": 0.8411911911911912
+    },
+    {
+      "class_id": 1,
+      "precision": 0.6236559139784946,
+      "recall": 0.6904761904761905,
+      "f1": 0.655367231638418,
+      "support": 84,
+      "auroc_ovr": 0.864604693552062
+    },
+    {
+      "class_id": 2,
+      "precision": 0.6067415730337079,
+      "recall": 0.5346534653465347,
+      "f1": 0.5684210526315789,
+      "support": 101,
+      "auroc_ovr": 0.7547442244224423
+    }
+  ],
+  "confusion_matrix": [
+    [
+      77,
+      10,
+      21
+    ],
+    [
+      12,
+      58,
+      14
+    ],
+    [
+      22,
+      25,
+      54
+    ]
+  ],
+  "confusion_matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted"
+  },
+  "warnings": []
+}

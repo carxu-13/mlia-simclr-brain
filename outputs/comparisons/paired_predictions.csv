@@ -82,7 +82,7 @@ sample_id,y_true,pretrained_pred,adapted_pred,outcome
 439,2,2,2,both_correct
 441,0,2,0,corrected
 456,2,0,2,corrected
-457,1,1,1,both_correct
+457,1,2,1,corrected
 459,2,2,2,both_correct
 461,2,2,2,both_correct
 464,2,0,2,corrected
@@ -231,7 +231,7 @@ sample_id,y_true,pretrained_pred,adapted_pred,outcome
 1166,0,0,0,both_correct
 1167,0,0,0,both_correct
 1170,1,1,1,both_correct
-1173,0,0,0,both_correct
+1173,0,2,0,corrected
 1174,2,2,2,both_correct
 1177,0,0,0,both_correct
 1179,0,0,0,both_correct

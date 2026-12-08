@@ -4,15 +4,15 @@
   "synthetic": false,
   "evaluation_set": "validation",
   "delta_adapted_minus_pretrained": {
-    "accuracy": 0.20783132530120485,
-    "macro_precision": 0.2138662394240245,
-    "macro_recall": 0.20443588646412802,
-    "macro_f1": 0.20964144212958102,
-    "macro_auroc_ovr": 0.13762776543703592
+    "accuracy": 0.21385542168674698,
+    "macro_precision": 0.21956620909966262,
+    "macro_recall": 0.21065468549422328,
+    "macro_f1": 0.21528029609434574,
+    "macro_auroc_ovr": 0.13768052418419252
   },
   "paired_outcomes": {
-    "both_correct": 218,
-    "corrected": 84,
+    "both_correct": 216,
+    "corrected": 86,
     "regressed": 15,
     "both_wrong": 15
   },

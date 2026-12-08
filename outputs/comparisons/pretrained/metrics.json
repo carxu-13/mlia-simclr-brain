@@ -8,7 +8,7 @@
     "split_id": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607:a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
     "encoder_id": "simclr_resnet50_openmmlab_200e_weights_only.pth",
     "classifier_id": "linear_probe_slot1/selected_pipeline.joblib",
-    "code_commit": "3f24f1ac0ffb332058798e8695ab39461158e9dc",
+    "code_commit": "44b28449e6745518929ab501aae72e893c83eaa5",
     "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
     "image_slot": 1,
     "encoder_frozen": true,
@@ -33,48 +33,48 @@
   ],
   "sample_ids_sha256": "af2ff00f9383d45edd625904836c77c44cba70222cd3144a1a8b50429b4087fd",
   "metrics": {
-    "accuracy": 0.7018072289156626,
-    "macro_precision": 0.6983762254901961,
-    "macro_recall": 0.7036514049351018,
-    "macro_f1": 0.6999802382248909,
-    "macro_auroc_ovr": 0.829330806712392
+    "accuracy": 0.6957831325301205,
+    "macro_precision": 0.6926762558145579,
+    "macro_recall": 0.6974326059050066,
+    "macro_f1": 0.6943413842601261,
+    "macro_auroc_ovr": 0.8292780479652354
   },
   "per_class": [
     {
       "class_id": 0,
-      "precision": 0.7421875,
-      "recall": 0.7723577235772358,
-      "f1": 0.7569721115537849,
+      "precision": 0.7401574803149606,
+      "recall": 0.7642276422764228,
+      "f1": 0.752,
       "support": 123,
-      "auroc_ovr": 0.8589100245069436
+      "auroc_ovr": 0.8588322246858832
     },
     {
       "class_id": 1,
-      "precision": 0.7156862745098039,
-      "recall": 0.7684210526315789,
-      "f1": 0.7411167512690355,
+      "precision": 0.7128712871287128,
+      "recall": 0.7578947368421053,
+      "f1": 0.7346938775510204,
       "support": 95,
-      "auroc_ovr": 0.8825227626027093
+      "auroc_ovr": 0.8825227626027091
     },
     {
       "class_id": 2,
-      "precision": 0.6372549019607843,
+      "precision": 0.625,
       "recall": 0.5701754385964912,
-      "f1": 0.6018518518518519,
+      "f1": 0.5963302752293578,
       "support": 114,
-      "auroc_ovr": 0.7465596330275229
+      "auroc_ovr": 0.7464791566071141
     }
   ],
   "confusion_matrix": [
     [
-      95,
+      94,
       7,
-      21
+      22
     ],
     [
       6,
-      73,
-      16
+      72,
+      17
     ],
     [
       27,

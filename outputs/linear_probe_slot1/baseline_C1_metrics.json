@@ -5,11 +5,11 @@
   "split": "train_val_seed42.npz",
   "C": 1.0,
   "train_accuracy": 1.0,
-  "validation_accuracy": 0.6807228915662651,
-  "macro_precision": 0.6773737373737374,
-  "macro_recall": 0.6822279275424333,
-  "macro_f1": 0.678517829369946,
-  "macro_auroc_ovr": 0.8252134513065691,
+  "validation_accuracy": 0.6837349397590361,
+  "macro_precision": 0.6804728793490037,
+  "macro_recall": 0.6851519041506204,
+  "macro_f1": 0.6817022648555335,
+  "macro_auroc_ovr": 0.825229183687448,
   "class_order": [
     0,
     1,
@@ -27,9 +27,9 @@
       17
     ],
     [
-      31,
+      30,
       22,
-      61
+      62
     ]
   ]
 }
