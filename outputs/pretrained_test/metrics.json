@@ -8,7 +8,7 @@
     "split_id": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607:a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
     "encoder_id": "192b37e822d0e0d04a27e23ad48a64ac58f9dfc313fee20ba0cf90bf29ac8b17",
     "classifier_id": "linear_probe_slot1/selected_pipeline.joblib",
-    "code_commit": "44b28449e6745518929ab501aae72e893c83eaa5",
+    "code_commit": "442e6db04373734ef2562187dd4aee0a77f191dd",
     "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
     "image_slot": 1,
     "encoder_frozen": true,
