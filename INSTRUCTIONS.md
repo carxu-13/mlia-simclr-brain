@@ -10,22 +10,22 @@
 
 After placing the data and pretrained checkpoint as described below, run `python run_all.py` to run the split check, both probes, fine-tuning, and validation/test comparisons in order (full training takes time). For a quick output without retraining, run `python run_all.py --results-only` to recompute metrics from the saved predictions; both commands print scores and save tables and plots in `outputs/run_results/`.
 
-To run the pipeline notebook by notebook, run the following steps in order. (Run everything from the repository root (notebooks also work from inside `notebooks)).
+To run the same pipeline notebook by notebook, run the following steps in order. (Run everything from the repository root (notebooks also work from inside `notebooks)).
  
 ### Step 1: Find files and create the split
  
-1. Put all of the data (brain_train_image_final.npy, brain_train_label.npy, brain_test_label.npy, and brain_test_image_final.npy) in a `/data` folder.
+1. Put all of the data (brain_train_image_final.npy, brain_train_label.npy, brain_test_label.npy, and brain_test_image_final.npy) in a `/data` folder if not already present.
 2. Run **`01_find_files.ipynb`**.
  
 This will locate and inspect the data as well as create the train/validation split (80/20, seed 42) used in future steps. 
  
 ### Step 2: Pretrained encoder check and linear probe
  
-1. Create a `/checkpoints` folder.
+1. Create a `/checkpoints` folder if not already present.
 2. Download the pretrained SimCLR model into it:
    [simclr_resnet50_16xb256-coslr-200e_in1k](https://download.openmmlab.com/mmselfsup/1.x/simclr/simclr_resnet50_16xb256-coslr-200e_in1k/simclr_resnet50_16xb256-coslr-200e_in1k_20220825-4d9cce50.pth)
    (source: the [MMPretrain SimCLR page](https://mmpretrain.readthedocs.io/en/latest/papers/simclr.html), "Pretrained models" table).
-   Save it as `checkpoints/simclr_resnet50_openmmlab_200e.pth`.
+   Save it as `checkpoints/simclr_resnet50_openmmlab_200e.pth` if not already present.
 3. Run **`02_check_simclr_checkpoint.ipynb`**.
  
 This converts the checkpoint to a weights-only file, loads the encoder, extracts features, trains the linear probe on the encoder, and saves the pretrained validation results.
