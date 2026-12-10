@@ -4,17 +4,17 @@
   "synthetic": false,
   "evaluation_set": "validation",
   "delta_adapted_minus_pretrained": {
-    "accuracy": 0.21385542168674698,
-    "macro_precision": 0.21956620909966262,
-    "macro_recall": 0.21065468549422328,
-    "macro_f1": 0.21528029609434574,
-    "macro_auroc_ovr": 0.13768052418419252
+    "accuracy": 0.19578313253012047,
+    "macro_precision": 0.19975069734828232,
+    "macro_recall": 0.19316787904721144,
+    "macro_f1": 0.1969663870188243,
+    "macro_auroc_ovr": 0.13884762517597227
   },
   "paired_outcomes": {
-    "both_correct": 216,
-    "corrected": 86,
-    "regressed": 15,
-    "both_wrong": 15
+    "both_correct": 215,
+    "corrected": 81,
+    "regressed": 16,
+    "both_wrong": 20
   },
   "note": "Descriptive comparison; no statistical significance or patient independence is implied."
 }

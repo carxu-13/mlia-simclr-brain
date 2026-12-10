@@ -8,7 +8,7 @@
     "split_id": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607:a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
     "encoder_id": "simclr_resnet50_openmmlab_200e_weights_only.pth",
     "classifier_id": "linear_probe_slot1/selected_pipeline.joblib",
-    "code_commit": "442e6db04373734ef2562187dd4aee0a77f191dd",
+    "code_commit": "af590c0fb4be6d6f58f3b9ed1049ee4ad5630279",
     "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
     "image_slot": 1,
     "encoder_frozen": true,

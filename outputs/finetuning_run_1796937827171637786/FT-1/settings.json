@@ -1,0 +1,47 @@
+{
+  "seed": 42,
+  "batch_size": 16,
+  "epochs": 10,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "classifier_lr": 0.001,
+  "loss": "cross_entropy",
+  "selection_metric": "validation_macro_f1_temporary_head",
+  "image_slot": 1,
+  "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
+  "mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "std": [
+    0.2290000021457672,
+    0.2239999920129776,
+    0.22499999403953552
+  ],
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "checkpoint_sha256": "192b37e822d0e0d04a27e23ad48a64ac58f9dfc313fee20ba0cf90bf29ac8b17",
+  "split_sha256": "105d26f6f9e59005b8e483820106abb8b13325dc64d94e82037046167a88d5e8",
+  "images_sha256": "17e65606cdeebda4b66ecc82babcae128910ceaad3b8cb9c1c82c370e1d98649",
+  "labels_sha256": "94f7fd91961fde8e53be42ff3253ee38a0c3669d455217491a18c3027738c0b3",
+  "torch_version": "2.14.1+cu130",
+  "device": "cuda",
+  "smoke_test": false,
+  "configuration": "FT-1",
+  "encoder_lr": 1e-05,
+  "trainable_encoder_layers": "all",
+  "trainable_encoder_parameters": 23508032,
+  "epoch": 9,
+  "train_loss": 0.03880249234302988,
+  "train_accuracy": 0.9924528301886792,
+  "train_macro_f1": 0.9925351903220484,
+  "train_macro_auroc": 0.9997977343060955,
+  "val_loss": 0.585705615669848,
+  "val_accuracy": 0.7891566265060241,
+  "val_macro_f1": 0.7846246847262419,
+  "val_macro_auroc": 0.9191600881388581
+}

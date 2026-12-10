@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "schema_version": 1,
+    "experiment_id": "pretrained_slot1_selected",
+    "representation": "pretrained",
+    "evaluation_set": "validation",
+    "dataset_id": "provided_brain_training_arrays",
+    "split_id": "64cc51f92c9634060e91b9cfb9aeaa0d7e87616dbd0772ccaa341c7b5c604607:a5d64e3223676bbe2337484de4756f0f4b392b8742b6fa8b790f1885725be565",
+    "encoder_id": "simclr_resnet50_openmmlab_200e_weights_only.pth",
+    "classifier_id": "linear_probe_slot1/selected_pipeline.joblib",
+    "code_commit": "af590c0fb4be6d6f58f3b9ed1049ee4ad5630279",
+    "preprocessing_id": "bilinear224_antialias_repeat3_checkpoint_mean_std_div255",
+    "image_slot": 1,
+    "encoder_frozen": true,
+    "synthetic": false,
+    "classifier_settings": {
+      "C": 0.1,
+      "scaler": "StandardScaler",
+      "selection_metric": "validation_macro_f1",
+      "candidate_C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ]
+    }
+  },
+  "n_samples": 332,
+  "class_order": [
+    0,
+    1,
+    2
+  ],
+  "sample_ids_sha256": "af2ff00f9383d45edd625904836c77c44cba70222cd3144a1a8b50429b4087fd",
+  "metrics": {
+    "accuracy": 0.6957831325301205,
+    "macro_precision": 0.6926762558145579,
+    "macro_recall": 0.6974326059050066,
+    "macro_f1": 0.6943413842601261,
+    "macro_auroc_ovr": 0.8292780479652354
+  },
+  "per_class": [
+    {
+      "class_id": 0,
+      "precision": 0.7401574803149606,
+      "recall": 0.7642276422764228,
+      "f1": 0.752,
+      "support": 123,
+      "auroc_ovr": 0.8588322246858832
+    },
+    {
+      "class_id": 1,
+      "precision": 0.7128712871287128,
+      "recall": 0.7578947368421053,
+      "f1": 0.7346938775510204,
+      "support": 95,
+      "auroc_ovr": 0.8825227626027091
+    },
+    {
+      "class_id": 2,
+      "precision": 0.625,
+      "recall": 0.5701754385964912,
+      "f1": 0.5963302752293578,
+      "support": 114,
+      "auroc_ovr": 0.7464791566071141
+    }
+  ],
+  "confusion_matrix": [
+    [
+      94,
+      7,
+      22
+    ],
+    [
+      6,
+      72,
+      17
+    ],
+    [
+      27,
+      22,
+      65
+    ]
+  ],
+  "confusion_matrix_axes": {
+    "rows": "actual",
+    "columns": "predicted"
+  },
+  "warnings": []
+}

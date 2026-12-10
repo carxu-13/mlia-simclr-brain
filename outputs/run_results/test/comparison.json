@@ -1,0 +1,20 @@
+{
+  "baseline_experiment": "pretrained_slot1_test",
+  "adapted_experiment": "adapted_slot1_test",
+  "synthetic": false,
+  "evaluation_set": "test",
+  "delta_adapted_minus_pretrained": {
+    "accuracy": 0.21501706484641636,
+    "macro_precision": 0.22055353801951272,
+    "macro_recall": 0.21518501056454842,
+    "macro_f1": 0.2189134586584962,
+    "macro_auroc_ovr": 0.14438509941755984
+  },
+  "paired_outcomes": {
+    "both_correct": 175,
+    "corrected": 77,
+    "regressed": 14,
+    "both_wrong": 27
+  },
+  "note": "Descriptive comparison; no statistical significance or patient independence is implied."
+}
