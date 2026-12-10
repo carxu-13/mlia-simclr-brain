@@ -7,6 +7,8 @@
 ---
  
 ## Running the Pipeline
+
+After placing the data and pretrained checkpoint as described below, run `python run_all.py` to run the split check, both probes, fine-tuning, and validation/test comparisons in order (full training takes time). For a quick output without retraining, run `python run_all.py --results-only` to recompute metrics from the saved predictions; both commands print scores and save tables and plots in `outputs/run_results/`.
  
 Run everything from the repository root (notebooks also work from inside `notebooks/`). Run the steps in order.
  
